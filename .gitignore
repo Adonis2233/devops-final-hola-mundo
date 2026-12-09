@@ -1,4 +1,2 @@
-node_modules
-.git
-.github
-*.test.js
+node_modules/
+.env
