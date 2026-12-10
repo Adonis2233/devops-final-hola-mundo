@@ -78,7 +78,7 @@ const pagina = `<!DOCTYPE html>
       <strong>Jest</strong> &middot; <strong>Docker</strong> &middot;
       <strong>GitHub Actions</strong>
     </p>
-    <span class="badge">Pr&aacute;ctica final &middot; ITLA</span>
+    <span class="badge">Pr&aacute;ctica final &middot; Devops</span>
   </main>
 </body>
 </html>`;
